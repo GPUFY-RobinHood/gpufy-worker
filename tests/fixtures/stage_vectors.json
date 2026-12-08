@@ -1,0 +1,30 @@
+{
+  "seed": "0x5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5ac3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3",
+  "arx": {
+    "kind": "arx",
+    "lanes": 256,
+    "rounds": 300,
+    "leafLanes": 64,
+    "first4": [
+      3029520104,
+      761456273,
+      900556132,
+      4277605796
+    ],
+    "root": "0x84e3778c514f9aaac99ba1f2b38f42c2c5a1e9ee836e300e8caf69d3379d4220"
+  },
+  "gather": {
+    "kind": "gather",
+    "lanes": 256,
+    "rounds": 50,
+    "tableLog2": 16,
+    "leafLanes": 64,
+    "first4": [
+      2669920466,
+      728521883,
+      2166740674,
+      4197164322
+    ],
+    "root": "0x8013bbe338a07c3c5df0021d4a4ae6cc3dbbc18b66d6346ef597d0c364c9e332"
+  }
+}

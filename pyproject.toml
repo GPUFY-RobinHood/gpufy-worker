@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpufy-worker"
+version = "0.2.0"
+description = "GPUfy GPU verification worker agent"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "wgpu>=0.24,<0.25",
+  "numpy>=1.24",
+  "psutil>=5.9",
+  "httpx>=0.27",
+  "anyio>=4.14.2",
+  "websockets>=12",
+]
+
+[project.optional-dependencies]
+nvidia = ["nvidia-ml-py>=12"]
+inference = ["onnx>=1.16", "onnxruntime>=1.18"]
+dev = ["pytest>=9.0.3"]
+build = ["pyinstaller>=6.10"]
+
+[project.scripts]
+gpu-worker = "gpu_worker.main:main"
+
+[tool.setuptools]
+package-dir = { "gpu_worker" = "." }
+packages = ["gpu_worker", "gpu_worker.hardware", "gpu_worker.benchmarks", "gpu_worker.monitoring", "gpu_worker.challenges", "gpu_worker.security"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

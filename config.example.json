@@ -1,0 +1,4 @@
+{
+  "api": "https://gpufy.xyz",
+  "note": "Run gpu-worker register with your own one-time dashboard code. This file is documentation only; never commit generated worker configuration."
+}

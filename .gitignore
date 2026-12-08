@@ -1,0 +1,17 @@
+.git/
+.env
+.env.*
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+out/
+cache/
+broadcast/
+*.tsbuildinfo
+.DS_Store
+config.json
