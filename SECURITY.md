@@ -16,7 +16,7 @@ Describe the affected public component/version, impact and a minimal local repro
 
 GPUfy is experimental; an independent security audit has not been completed. Compute verification does not prove physical GPU identity or ownership. A single operator currently signs verifier evidence; there is no verifier quorum. HARDWARE_ATTESTED is unavailable. Hardware/platform coverage and assurance profiles are limited.
 
-Token rewards, mining and claims are inactive on mainnet. Keep dependencies current, check the network and deployed addresses, and review any transaction before signing. Source availability, regression tests and a mainnet deployment are not security certification.
+Compute mining and GPUFY reward earning are live on Robinhood Chain Mainnet (chain ID 4663). Public reward claims open only after on-chain activation; current status is shown at https://gpufy.xyz/mining. Legacy virtual mining is disabled. Keep dependencies current, check the network and deployed addresses, and review any transaction before signing. Source availability, regression tests and a mainnet deployment are not security certification.
 
 ## Maintainer activation
 
